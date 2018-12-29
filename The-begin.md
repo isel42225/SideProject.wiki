@@ -1,1 +1,0 @@
-This project started because goncalo didnt want to play Warframe with me, so we were bored and say lets start a site and we did it, still he doesnt want to play Warframe, shame.
